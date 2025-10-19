@@ -1,5 +1,5 @@
 # State
-```
+```cs
 interface IState { void Handle(Context c); }
 
 class StateA : IState {
